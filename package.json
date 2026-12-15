@@ -29,6 +29,9 @@
     "type": "git",
     "url": "git+https://github.com/lucienimmink/titleformat.git"
   },
+  "publishConfig": {
+    "access": "public"
+  },
   "author": "lucien immink",
   "license": "MIT"
 }
